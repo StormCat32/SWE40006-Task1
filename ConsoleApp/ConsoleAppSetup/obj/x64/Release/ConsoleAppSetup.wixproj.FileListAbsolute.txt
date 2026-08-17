@@ -1,0 +1,8 @@
+C:\Users\hsmcr\OneDrive - Swinburne University\University\Year 5 - Semester 2\Software Deployment and Evolution\DeploymentTask1\ConsoleApp\ConsoleAppSetup\obj\x64\Release\ConsoleAppSetup.wixproj.CoreCompileInputs.cache
+C:\Users\hsmcr\OneDrive - Swinburne University\University\Year 5 - Semester 2\Software Deployment and Evolution\DeploymentTask1\ConsoleApp\ConsoleAppSetup\obj\x64\Release\en-US\cab1.cab
+C:\Users\hsmcr\OneDrive - Swinburne University\University\Year 5 - Semester 2\Software Deployment and Evolution\DeploymentTask1\ConsoleApp\ConsoleAppSetup\obj\x64\Release\en-US\ConsoleAppSetup.msi
+C:\Users\hsmcr\OneDrive - Swinburne University\University\Year 5 - Semester 2\Software Deployment and Evolution\DeploymentTask1\ConsoleApp\ConsoleAppSetup\obj\x64\Release\en-US\ConsoleAppSetup.wixpdb
+C:\Users\hsmcr\OneDrive - Swinburne University\University\Year 5 - Semester 2\Software Deployment and Evolution\DeploymentTask1\ConsoleApp\ConsoleAppSetup\obj\x64\Release\ConsoleAppSetup.wixproj.BindTracking-en-US.txt
+C:\Users\hsmcr\OneDrive - Swinburne University\University\Year 5 - Semester 2\Software Deployment and Evolution\DeploymentTask1\ConsoleApp\ConsoleAppSetup\bin\x64\Release\en-US\ConsoleAppSetup.msi
+C:\Users\hsmcr\OneDrive - Swinburne University\University\Year 5 - Semester 2\Software Deployment and Evolution\DeploymentTask1\ConsoleApp\ConsoleAppSetup\bin\x64\Release\en-US\cab1.cab
+C:\Users\hsmcr\OneDrive - Swinburne University\University\Year 5 - Semester 2\Software Deployment and Evolution\DeploymentTask1\ConsoleApp\ConsoleAppSetup\bin\x64\Release\en-US\ConsoleAppSetup.wixpdb
