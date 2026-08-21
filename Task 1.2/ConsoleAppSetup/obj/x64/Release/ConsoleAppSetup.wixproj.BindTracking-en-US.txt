@@ -1,0 +1,7 @@
+BuiltContentOutput	C:\Users\hsmcr\OneDrive - Swinburne University\University\Year 5 - Semester 2\Software Deployment and Evolution\DeploymentTask1\ConsoleApp\ConsoleAppSetup\obj\x64\Release\en-US\cab1.cab
+BuiltPdbOutput	C:\Users\hsmcr\OneDrive - Swinburne University\University\Year 5 - Semester 2\Software Deployment and Evolution\DeploymentTask1\ConsoleApp\ConsoleAppSetup\obj\x64\Release\en-US\ConsoleAppSetup.wixpdb
+BuiltTargetOutput	C:\Users\hsmcr\OneDrive - Swinburne University\University\Year 5 - Semester 2\Software Deployment and Evolution\DeploymentTask1\ConsoleApp\ConsoleAppSetup\obj\x64\Release\en-US\ConsoleAppSetup.msi
+Input	C:\Users\hsmcr\OneDrive - Swinburne University\University\Year 5 - Semester 2\Software Deployment and Evolution\DeploymentTask1\ConsoleApp\ConsoleApp\bin\Release\net10.0\ConsoleApp.dll
+Input	C:\Users\hsmcr\OneDrive - Swinburne University\University\Year 5 - Semester 2\Software Deployment and Evolution\DeploymentTask1\ConsoleApp\ConsoleApp\bin\Release\net10.0\ConsoleApp.exe
+Input	C:\Users\hsmcr\OneDrive - Swinburne University\University\Year 5 - Semester 2\Software Deployment and Evolution\DeploymentTask1\ConsoleApp\ConsoleApp\bin\Release\net10.0\ConsoleApp.runtimeconfig.json
+Intermediate	C:\Users\hsmcr\OneDrive - Swinburne University\University\Year 5 - Semester 2\Software Deployment and Evolution\DeploymentTask1\ConsoleApp\ConsoleAppSetup\obj\x64\Release\en-US\cab1.cab
