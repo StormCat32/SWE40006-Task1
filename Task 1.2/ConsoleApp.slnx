@@ -5,8 +5,8 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="ConsoleApp/ConsoleApp.csproj" />
   <Project Path="ConsoleAppSetup/ConsoleAppSetup.wixproj" Type="b7dd6f7e-def8-4e67-b5b7-07ef123db6f0" Id="47483f4d-9216-463e-a708-940c3138ceb1">
     <Platform Solution="*|Any CPU" Project="x64" />
   </Project>
+  <Project Path="DeploymentGame1/DeploymentGame1.csproj" Id="f1d6719d-1d88-4a4a-9ffd-84ff904bef8c" />
 </Solution>

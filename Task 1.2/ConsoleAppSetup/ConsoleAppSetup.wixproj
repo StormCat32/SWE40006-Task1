@@ -1,5 +1,5 @@
 ﻿<Project Sdk="WixToolset.Sdk/6.0.0">
   <ItemGroup>
-    <ProjectReference Include="..\ConsoleApp\ConsoleApp.csproj" />
+    <ProjectReference Include="..\DeploymentGame1\DeploymentGame1.csproj" />
   </ItemGroup>
 </Project>

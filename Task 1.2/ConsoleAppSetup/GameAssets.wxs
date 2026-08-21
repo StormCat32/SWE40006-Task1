@@ -1,0 +1,9 @@
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+  <Fragment>
+	<ComponentGroup Id="GameAssets" Directory="ASSETFOLDER">
+	  <Component>
+		  <File Source="Content/olo.xnb"/>
+	  </Component>
+	</ComponentGroup>
+  </Fragment>
+</Wix>
